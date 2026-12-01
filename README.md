@@ -5,8 +5,8 @@ Este repositorio contiene los archivos de traducción al español de **TsukiReBu
 
 
 ## 📊 Estado del Proyecto
-* **Progreso actual:** ~22,000 / 43,960 líneas traducidas (50% completado).
-* **Estado:** En desarrollo activo (en proceso de traducción y revisión de estilo).
+* **Progreso actual:** 43,960 líneas traducidas (100% completado).
+* **Estado:** COMPLETO
 
 ## 🛠️ Metodología y Herramientas
 Para procesar el volumen masivo de diálogos y mantener la coherencia narrativa, los saltos de línea y la estructura original de los archivos del juego sin errores de formato, este proyecto utiliza mi herramienta de traducción automatizada:
@@ -19,7 +19,7 @@ Gracias a este flujo de trabajo híbrido (combinando modelos de IA en la nube y 
 1. Descarga o clona este repositorio.
 2. *(Opcional)* Haz una copia de seguridad de los archivos originales de tu juego.
 3. Abre la carpeta con los archivos traducidos y **copia y pega su contenido directamente dentro de la carpeta raíz de archivos del juego**, aceptando reemplazar cuando el sistema te lo pida.
-4. Ejecuta el juego normalmente. *(Nota: Las líneas posteriores a la 11,000 aparecerán temporalmente en su idioma original mientras avanza la traducción).*
+4. Ejecuta el juego normalmente.
 
 ---
 *Proyecto mantenido por [Valal](https://github.com/SoyValal).*
